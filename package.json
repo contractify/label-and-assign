@@ -29,6 +29,9 @@
     "minimatch": "^10.2.6",
     "zod": "^4.6.7"
   },
+  "overrides": {
+    "glob": "^14.0.6"
+  },
   "devDependencies": {
     "@types/jest": "^30.0.0",
     "@types/js-yaml": "^4.0.9",
